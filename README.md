@@ -9,11 +9,7 @@ DANGEROUS) and shown on a 16×2 I²C LCD and the Serial Monitor.
 
 ## Block diagram
 
-![Block diagram of the MQ-9 gas sensor interfaced with Arduino Uno and I²C LCD](images/block-diagram.png)
-
-## Hardware
-
-- Arduino Uno# MQ-9 Gas Sensor with Arduino Uno and I²C LCD
+![Block diagram of the MQ-9 gas sensor interfaced with Arduino Uno and I²C LCD](images/block-diagram.png)# MQ-9 Gas Sensor with Arduino Uno and I²C LCD
 
 Lab project for *Programming Using a Microcontroller*, Department of
 Physics, Cochin University of Science and Technology (CUSAT).
@@ -152,6 +148,25 @@ Submitted to Dr. Vineeth Mohanan.
 ## License
 
 Released under the MIT License.
+
+## Hardware
+
+- Arduino Uno# MQ-9 Gas Sensor with Arduino Uno and I²C LCD
+
+Lab project for *Programming Using a Microcontroller*, Department of
+Physics, Cochin University of Science and Technology (CUSAT).
+
+An MQ-9 gas sensor module is read by an Arduino Uno. The analogue value
+is classified into four demonstration levels (GOOD, MODERATE, POOR,
+DANGEROUS) and shown on a 16×2 I²C LCD and the Serial Monitor.
+
+## Block diagram
+
+![Block diagram of the MQ-9 gas sensor interfaced with Arduino Uno and I²C LCD](images/block-diagram.png)
+
+## Hardware
+
+- Arduino Uno
 - MQ-9 gas sensor module
 - 16×2 LCD with I²C backpack (address `0x27`)
 - Breadboard, jumper wires, USB cable
